@@ -1,0 +1,7 @@
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.exe.config
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.exe
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.pdb
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.csproj.AssemblyReference.cache
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.csproj.CoreCompileInputs.cache
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.exe
+U:\TrabalhoAtividade - PA\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.pdb
